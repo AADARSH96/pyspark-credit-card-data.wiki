@@ -7,9 +7,7 @@ Welcome to the pyspark-credit-card-data wiki!
 - [Prerequisites](#prerequisites)
 - [Project Structure](#Structure)
 - [Usage](#usage)
-- [Configuration](#configuration)
-- [Contributing](#contributing)
-- [License](#license)
+- [Output](#Output)
 
 ## Overview
 
@@ -24,7 +22,14 @@ Before using the script, make sure you have the following installed:
 - Faker
 
 ## Structure
+<img width="471" alt="Screenshot 2024-01-18 at 10 32 39 AM" src="https://github.com/DataFoundryHub/pyspark-credit-card-data/assets/30507087/3e970d24-85ba-42b8-acf8-40f3af9e99d6">
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/your-username/fake-credit-card-data-generator.git
+## Output
+<img width="703" alt="Screenshot 2024-01-18 at 10 40 13 AM" src="https://github.com/DataFoundryHub/pyspark-credit-card-data/assets/30507087/f568acb7-d48c-4a8f-b3f2-ab7f3bc96fbc">
+
+<img width="703" alt="Screenshot 2024-01-18 at 10 40 59 AM" src="https://github.com/DataFoundryHub/pyspark-credit-card-data/assets/30507087/a1367d4e-f4f5-4d2e-bb3d-5e5849d59d3b">
+
+<img width="703" alt="Screenshot 2024-01-18 at 10 41 37 AM" src="https://github.com/DataFoundryHub/pyspark-credit-card-data/assets/30507087/b47f289f-3e02-4b54-8a9f-fc1f58335b5d">
+
+
+
