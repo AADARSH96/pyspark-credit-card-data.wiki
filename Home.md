@@ -5,7 +5,7 @@ Welcome to the pyspark-credit-card-data wiki!
 ## Table of Contents
 - [Overview](#overview)
 - [Prerequisites](#prerequisites)
-- [Installation](#installation)
+- [Project Structure](#Project Structure)
 - [Usage](#usage)
 - [Configuration](#configuration)
 - [Contributing](#contributing)
@@ -23,7 +23,7 @@ Before using the script, make sure you have the following installed:
 - Python 3
 - Faker
 
-## Installation
+## Project Structure
 
 1. Clone this repository:
    ```bash
