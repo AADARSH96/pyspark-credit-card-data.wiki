@@ -23,7 +23,7 @@ Before using the script, make sure you have the following installed:
 - Python 3
 - Faker
 
-##Structure
+## Structure
 
 1. Clone this repository:
    ```bash
